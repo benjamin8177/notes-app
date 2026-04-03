@@ -1,0 +1,21 @@
+* { box-sizing: border-box; font-family: 'Outfit', sans-serif;}
+
+body { background: #cbd5e1; display: flex; flex-wrap: wrap; margin: 0; padding-top: 3rem; padding-bottom: 3rem; min-height: 100vh;}
+
+.add { position: fixed; top: 1rem; right: 1rem; background: #3b82f6; color: white; border: none; border-radius: 8px; padding: 10px 20px; font-size: 1rem; cursor: pointer; transition: 0.3s; box-shadow: 0 4px 10px rgba(59, 130, 246, 0.4); z-index: 1000; font-weight: 600;}
+.add:hover { background: #2563eb;}
+
+.note { background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin: 20px; height: 400px; width: 400px; overflow-y: auto; border-radius: 15px; position: relative;}
+
+.note .tools { background: #1e293b; display: flex; justify-content: flex-end; padding: 10px; position: sticky; top: 0; z-index: 10; border-radius: 15px 15px 0 0;}
+.note .tools button { background: transparent; border: none; color: white; cursor: pointer; font-size: 1.2rem; margin-left: 15px; transition: 0.3s;}
+.note .tools button:hover { color: #3b82f6;}
+
+.note .main { padding: 20px; font-size: 1.1rem; line-height: 1.6;}
+.note .main h1, .note .main h2, .note .main h3 { margin-bottom: 10px;}
+.note .main ul { padding-left: 20px;}
+
+.note textarea { outline: none; border: none; width: 100%; height: calc(100% - 50px); padding: 20px; font-size: 1.1rem; line-height: 1.6; resize: none; border-radius: 0 0 15px 15px; display: block;}
+.note textarea:focus { border: none;}
+
+.hidden { display: none;}
